@@ -1,0 +1,6 @@
+azure-functions
+azure-cosmos
+azure-communication-email
+azure-communication-sms
+requests
+python-dateutil
